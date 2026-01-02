@@ -1,0 +1,19 @@
+---
+verbosity: WARNING
+
+input-files:
+  - book.md
+
+output-file: book.pdf
+
+variables:
+  papersize: a4
+
+filters:
+  - pandoc-crossref
+
+syntax-highlighting: default
+
+template: eisvogel
+...
+
